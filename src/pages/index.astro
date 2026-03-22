@@ -1,0 +1,738 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="EdgeNVR - Self-Hosted AI Security Camera System | Patton Security"
+  description="Open-source NVR with AI person detection. Self-hosted, private, Docker-based. ONVIF camera support, Telegram alerts, polygon detection zones. No cloud required."
+  keywords="self-hosted NVR, AI person detection, Docker NVR, open source security cameras, Frigate alternative, private NVR, ONVIF NVR"
+>
+  <!-- Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">Open Source</div>
+        <h1>EdgeNVR</h1>
+        <p class="hero-subtitle">
+          Self-hosted network video recorder with AI-powered person detection.
+          Your cameras, your data, your server. No cloud required.
+        </p>
+        <div class="hero-actions">
+          <a href="https://github.com/jpatton72/edgenvr" class="cta-button" target="_blank" rel="noopener">View on GitHub</a>
+          <a href="#pricing" class="cta-button secondary-button">See Pricing</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features-section">
+    <div class="container">
+      <h2>Built for Privacy-First Security</h2>
+      <p class="section-subtitle">Everything runs on your hardware. No subscriptions, no cloud dependency, no vendor lock-in.</p>
+
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🤖</div>
+          <h3>AI Person Detection</h3>
+          <p>YOLO-powered real-time person detection. Get alerts only when it matters - not every time a cat walks by.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📹</div>
+          <h3>Universal Camera Support</h3>
+          <p>Works with ONVIF, RTSP, and USB cameras. Auto-discovers cameras on your network.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔒</div>
+          <h3>100% Self-Hosted</h3>
+          <p>Runs entirely on your hardware via Docker. Your footage never leaves your network.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📱</div>
+          <h3>Telegram Alerts</h3>
+          <p>Instant notifications with snapshot images when a person is detected in your defined zones.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🎯</div>
+          <h3>Detection Zones</h3>
+          <p>Draw polygon zones on your camera feed. Only trigger alerts for the areas you care about.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🖥️</div>
+          <h3>Web Dashboard</h3>
+          <p>Clean React-based interface for live views, recording playback, and camera management.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="how-it-works">
+    <div class="container">
+      <h2>Up and Running in 5 Minutes</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <h3>Clone & Configure</h3>
+          <p>Clone the repo and set your camera URLs in the config file.</p>
+          <code>git clone https://github.com/jpatton72/edgenvr.git</code>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <h3>Docker Compose Up</h3>
+          <p>One command starts the entire stack - backend, frontend, and AI engine.</p>
+          <code>docker-compose up -d</code>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <h3>Open Dashboard</h3>
+          <p>Access your cameras at <code>http://localhost:3000</code> and start monitoring.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech Specs -->
+  <section class="specs-section">
+    <div class="container">
+      <h2>Technical Details</h2>
+      <div class="specs-grid">
+        <div class="spec-group">
+          <h3>Backend</h3>
+          <ul>
+            <li>Python / FastAPI</li>
+            <li>SQLite database</li>
+            <li>YOLO26n inference engine</li>
+            <li>1 FPS continuous / 15 FPS event recording</li>
+          </ul>
+        </div>
+        <div class="spec-group">
+          <h3>Frontend</h3>
+          <ul>
+            <li>React + Vite</li>
+            <li>Live camera grid view</li>
+            <li>Recording playback with scrubbing</li>
+            <li>Camera management UI</li>
+          </ul>
+        </div>
+        <div class="spec-group">
+          <h3>Requirements</h3>
+          <ul>
+            <li>Docker & Docker Compose</li>
+            <li>4GB+ RAM recommended</li>
+            <li>Any x86_64 Linux host</li>
+            <li>ONVIF/RTSP cameras or USB webcam</li>
+          </ul>
+        </div>
+        <div class="spec-group">
+          <h3>Integrations</h3>
+          <ul>
+            <li>Telegram notifications</li>
+            <li>ONVIF auto-discovery</li>
+            <li>Polygon detection zones</li>
+            <li>Presence detection</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="pricing-section" id="pricing">
+    <div class="container">
+      <h2>Simple, Transparent Pricing</h2>
+      <p class="section-subtitle">The core is free and open source. Pay for premium features if you need them.</p>
+
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3>Community</h3>
+            <div class="price">Free</div>
+            <p>Forever open source</p>
+          </div>
+          <ul class="pricing-features">
+            <li>Up to 4 cameras</li>
+            <li>AI person detection</li>
+            <li>Web dashboard</li>
+            <li>ONVIF auto-discovery</li>
+            <li>Continuous recording</li>
+            <li>Community support via GitHub</li>
+          </ul>
+          <a href="https://github.com/jpatton72/edgenvr" class="cta-button secondary-button" target="_blank" rel="noopener">Get Started Free</a>
+        </div>
+
+        <div class="pricing-card featured">
+          <div class="pricing-badge">Most Popular</div>
+          <div class="pricing-header">
+            <h3>Pro</h3>
+            <div class="price">$49</div>
+            <p>One-time payment, lifetime updates</p>
+          </div>
+          <ul class="pricing-features">
+            <li>Unlimited cameras</li>
+            <li>AI person detection</li>
+            <li>Telegram alert notifications</li>
+            <li>Polygon detection zones</li>
+            <li>Presence detection</li>
+            <li>Priority email support</li>
+            <li>Early access to new features</li>
+          </ul>
+          <a href="https://pattonsecurity.lemonsqueezy.com/buy/edgenvr-pro?embed=1" class="lemonsqueezy-button cta-button">Buy Pro License</a>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3>Business</h3>
+            <div class="price">$199</div>
+            <p>One-time + optional support contract</p>
+          </div>
+          <ul class="pricing-features">
+            <li>Everything in Pro</li>
+            <li>Multi-site deployment support</li>
+            <li>Custom detection model training</li>
+            <li>Installation assistance (remote)</li>
+            <li>Dedicated support channel</li>
+            <li>Commercial use license</li>
+          </ul>
+          <a href="https://pattonsecurity.lemonsqueezy.com/buy/edgenvr-business?embed=1" class="lemonsqueezy-button cta-button">Buy Business License</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comparison -->
+  <section class="comparison-section">
+    <div class="container">
+      <h2>EdgeNVR vs. The Competition</h2>
+      <div class="comparison-table-wrapper">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>EdgeNVR</th>
+              <th>Frigate</th>
+              <th>Blue Iris</th>
+              <th>Cloud NVRs</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Self-hosted</td>
+              <td class="check">Yes</td>
+              <td class="check">Yes</td>
+              <td class="check">Yes</td>
+              <td class="cross">No</td>
+            </tr>
+            <tr>
+              <td>AI person detection</td>
+              <td class="check">Built-in</td>
+              <td class="check">Yes</td>
+              <td class="partial">Add-on</td>
+              <td class="check">Yes</td>
+            </tr>
+            <tr>
+              <td>Docker-based</td>
+              <td class="check">Yes</td>
+              <td class="check">Yes</td>
+              <td class="cross">Windows only</td>
+              <td class="cross">N/A</td>
+            </tr>
+            <tr>
+              <td>One-time pricing</td>
+              <td class="check">$49</td>
+              <td class="check">Free</td>
+              <td class="check">$65</td>
+              <td class="cross">$5-30/mo</td>
+            </tr>
+            <tr>
+              <td>Telegram alerts</td>
+              <td class="check">Built-in</td>
+              <td class="partial">Via MQTT</td>
+              <td class="partial">Plugin</td>
+              <td class="partial">App only</td>
+            </tr>
+            <tr>
+              <td>Detection zones</td>
+              <td class="check">Polygon</td>
+              <td class="check">Yes</td>
+              <td class="check">Yes</td>
+              <td class="partial">Basic</td>
+            </tr>
+            <tr>
+              <td>Setup complexity</td>
+              <td class="check">5 min</td>
+              <td class="partial">30+ min</td>
+              <td class="partial">1+ hour</td>
+              <td class="check">5 min</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="page-cta">
+    <div class="container">
+      <div class="cta-content">
+        <h2>Take Control of Your Security Cameras</h2>
+        <p>
+          Stop paying monthly fees for cloud NVR services. EdgeNVR gives you professional-grade
+          surveillance with AI detection on your own hardware.
+        </p>
+        <div class="cta-buttons">
+          <a href="https://pattonsecurity.lemonsqueezy.com/buy/edgenvr-pro?embed=1" class="lemonsqueezy-button cta-button">Get Pro License - $49</a>
+          <a href="https://github.com/jpatton72/edgenvr" class="cta-button secondary-button" target="_blank" rel="noopener">View on GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-hero {
+    background: linear-gradient(135deg, #003366 0%, #1a1a2e 50%, #2C3E50 100%);
+    padding: 120px 0 80px;
+    text-align: center;
+    color: #F5F5F5;
+  }
+
+  .hero-badge {
+    display: inline-block;
+    background: rgba(184, 134, 11, 0.2);
+    border: 1px solid #B8860B;
+    color: #B8860B;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: 600;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  .hero-content h1 {
+    font-size: 4em;
+    margin-bottom: 20px;
+    color: #F5F5F5;
+    letter-spacing: -1px;
+  }
+
+  .hero-subtitle {
+    font-size: 1.3em;
+    max-width: 700px;
+    margin: 0 auto 40px;
+    opacity: 0.95;
+    line-height: 1.6;
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .cta-button {
+    display: inline-block;
+    background-color: #B8860B;
+    color: #1a1a2e;
+    padding: 14px 32px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1.05em;
+    transition: all 0.3s ease;
+    border: 2px solid #B8860B;
+  }
+
+  .cta-button:hover {
+    background-color: #DAA520;
+    border-color: #DAA520;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(184, 134, 11, 0.3);
+  }
+
+  .secondary-button {
+    background: transparent;
+    color: #F5F5F5;
+    border-color: #F5F5F5;
+  }
+
+  .secondary-button:hover {
+    background: #F5F5F5;
+    color: #1a1a2e;
+    border-color: #F5F5F5;
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* Features */
+  .features-section {
+    padding: 80px 0;
+  }
+
+  .features-section h2,
+  .how-it-works h2,
+  .specs-section h2,
+  .pricing-section h2,
+  .comparison-section h2 {
+    text-align: center;
+    color: #B8860B;
+    font-size: 2.4em;
+    margin-bottom: 15px;
+  }
+
+  .section-subtitle {
+    text-align: center;
+    color: #ECF0F1;
+    font-size: 1.15em;
+    max-width: 600px;
+    margin: 0 auto 50px;
+    opacity: 0.85;
+  }
+
+  .feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+  }
+
+  .feature-card {
+    background: rgba(0, 51, 102, 0.1);
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid rgba(184, 134, 11, 0.15);
+    transition: border-color 0.3s ease;
+  }
+
+  .feature-card:hover {
+    border-color: rgba(184, 134, 11, 0.4);
+  }
+
+  .feature-icon {
+    font-size: 2.5em;
+    margin-bottom: 15px;
+  }
+
+  .feature-card h3 {
+    color: #B8860B;
+    font-size: 1.3em;
+    margin-bottom: 10px;
+  }
+
+  .feature-card p {
+    color: #ECF0F1;
+    line-height: 1.6;
+    font-size: 0.95em;
+  }
+
+  /* How It Works */
+  .how-it-works {
+    background: rgba(0, 51, 102, 0.08);
+    padding: 80px 0;
+  }
+
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin-top: 50px;
+  }
+
+  .step {
+    text-align: center;
+  }
+
+  .step-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #B8860B;
+    color: #1a1a2e;
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+
+  .step h3 {
+    color: #F5F5F5;
+    font-size: 1.3em;
+    margin-bottom: 10px;
+  }
+
+  .step p {
+    color: #ECF0F1;
+    line-height: 1.6;
+    margin-bottom: 15px;
+  }
+
+  .step code {
+    display: inline-block;
+    background: rgba(0, 0, 0, 0.3);
+    color: #B8860B;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 0.9em;
+    font-family: 'Courier New', monospace;
+  }
+
+  /* Specs */
+  .specs-section {
+    padding: 80px 0;
+  }
+
+  .specs-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+  }
+
+  .spec-group {
+    background: rgba(0, 51, 102, 0.1);
+    padding: 25px;
+    border-radius: 10px;
+    border-top: 3px solid #B8860B;
+  }
+
+  .spec-group h3 {
+    color: #B8860B;
+    font-size: 1.2em;
+    margin-bottom: 15px;
+  }
+
+  .spec-group ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .spec-group li {
+    padding: 6px 0;
+    color: #ECF0F1;
+    font-size: 0.9em;
+    border-bottom: 1px solid rgba(184, 134, 11, 0.1);
+  }
+
+  .spec-group li:last-child {
+    border-bottom: none;
+  }
+
+  /* Pricing */
+  .pricing-section {
+    background: rgba(0, 51, 102, 0.08);
+    padding: 80px 0;
+  }
+
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+    align-items: start;
+  }
+
+  .pricing-card {
+    background: rgba(44, 62, 80, 0.3);
+    border-radius: 12px;
+    padding: 40px 30px;
+    border: 1px solid rgba(184, 134, 11, 0.15);
+    text-align: center;
+    position: relative;
+  }
+
+  .pricing-card.featured {
+    border-color: #B8860B;
+    transform: scale(1.05);
+    box-shadow: 0 8px 30px rgba(184, 134, 11, 0.15);
+  }
+
+  .pricing-badge {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #B8860B;
+    color: #1a1a2e;
+    padding: 4px 20px;
+    border-radius: 20px;
+    font-size: 0.85em;
+    font-weight: bold;
+  }
+
+  .pricing-header h3 {
+    color: #F5F5F5;
+    font-size: 1.5em;
+    margin-bottom: 10px;
+  }
+
+  .price {
+    color: #B8860B;
+    font-size: 3em;
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+
+  .pricing-header p {
+    color: #ECF0F1;
+    opacity: 0.7;
+    font-size: 0.9em;
+    margin-bottom: 25px;
+  }
+
+  .pricing-features {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+    text-align: left;
+  }
+
+  .pricing-features li {
+    padding: 10px 0 10px 28px;
+    color: #ECF0F1;
+    position: relative;
+    border-bottom: 1px solid rgba(184, 134, 11, 0.1);
+  }
+
+  .pricing-features li::before {
+    content: '\2713';
+    position: absolute;
+    left: 0;
+    color: #B8860B;
+    font-weight: bold;
+  }
+
+  .pricing-card .cta-button {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* Comparison */
+  .comparison-section {
+    padding: 80px 0;
+  }
+
+  .comparison-table-wrapper {
+    overflow-x: auto;
+    margin-top: 50px;
+  }
+
+  .comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+  }
+
+  .comparison-table th,
+  .comparison-table td {
+    padding: 14px 20px;
+    text-align: left;
+    border-bottom: 1px solid rgba(184, 134, 11, 0.15);
+  }
+
+  .comparison-table th {
+    color: #B8860B;
+    font-size: 1.1em;
+    background: rgba(0, 51, 102, 0.15);
+  }
+
+  .comparison-table th:first-child {
+    border-radius: 8px 0 0 0;
+  }
+
+  .comparison-table th:last-child {
+    border-radius: 0 8px 0 0;
+  }
+
+  .comparison-table td {
+    color: #ECF0F1;
+  }
+
+  .comparison-table td.check {
+    color: #2ecc71;
+  }
+
+  .comparison-table td.cross {
+    color: #e74c3c;
+  }
+
+  .comparison-table td.partial {
+    color: #f39c12;
+  }
+
+  .comparison-table tr:hover {
+    background: rgba(184, 134, 11, 0.05);
+  }
+
+  /* CTA */
+  .page-cta {
+    background: linear-gradient(135deg, #2C3E50 0%, #003366 100%);
+    padding: 80px 0;
+    text-align: center;
+  }
+
+  .cta-content h2 {
+    color: #F5F5F5;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+  }
+
+  .cta-content p {
+    font-size: 1.2em;
+    color: #ECF0F1;
+    max-width: 700px;
+    margin: 0 auto 40px;
+    line-height: 1.7;
+  }
+
+  .cta-buttons {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  /* Responsive */
+  @media (max-width: 1024px) {
+    .feature-grid,
+    .specs-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .pricing-card.featured {
+      transform: none;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .hero-content h1 {
+      font-size: 2.8em;
+    }
+
+    .feature-grid,
+    .steps,
+    .specs-grid,
+    .pricing-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .hero-actions,
+    .cta-buttons {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .cta-button {
+      width: 100%;
+      max-width: 300px;
+      text-align: center;
+    }
+  }
+</style>

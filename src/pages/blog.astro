@@ -1,0 +1,208 @@
+---
+import BlogLayout from '../../layouts/BlogLayout.astro';
+---
+
+<BlogLayout
+  title="Why Your Church Needs a Self-Hosted NVR with AI Detection - Patton Security"
+  description="Cloud camera subscriptions are expensive and hand your footage to third parties. Here's why a self-hosted NVR with AI person detection is the smarter choice for faith communities."
+  publishDate="2026-03-17"
+  readTime="8 min read"
+  keywords="self-hosted NVR, AI person detection, church security cameras, Docker NVR, Frigate alternative, private security cameras, open source NVR, EdgeNVR"
+>
+
+  <p>
+    If your church or school uses security cameras, there's a good chance you're paying a monthly fee
+    for cloud storage. Ring, Nest, Verkada, Rhombus — they all charge $5 to $30 per camera per month
+    for the privilege of storing <em>your</em> footage on <em>their</em> servers.
+  </p>
+
+  <p>
+    For a small church with 8 cameras, that's $40 to $240 per month — $480 to $2,880 per year — just
+    to record video. And if you ever cancel? Your footage disappears.
+  </p>
+
+  <p>
+    There's a better way: <strong>self-hosted NVR software</strong> that runs on your own hardware, keeps
+    footage on your network, and uses AI to detect people — not just motion.
+  </p>
+
+  <h2>The Problem with Cloud NVR Services</h2>
+
+  <p>Cloud-based camera systems have three fundamental issues for faith-based organizations:</p>
+
+  <h3>1. Recurring Costs Add Up Fast</h3>
+  <p>
+    What starts as "just $10/month" per camera becomes a significant line item in your budget.
+    A 12-camera system on a cloud plan can easily exceed $3,000 per year. That money could fund
+    a youth program, building maintenance, or community outreach.
+  </p>
+
+  <h3>2. Your Footage Leaves Your Network</h3>
+  <p>
+    When footage is stored in the cloud, you're trusting a third party with sensitive video of your
+    congregation, their children, and your facility. Data breaches happen. Subpoenas happen.
+    For organizations handling vulnerable populations, keeping video data under your control isn't
+    paranoia — it's prudent stewardship.
+  </p>
+
+  <h3>3. Vendor Lock-in</h3>
+  <p>
+    Most cloud NVR systems only work with their own cameras or require their specific hardware.
+    If the company raises prices, changes terms, or shuts down, you're stuck replacing everything.
+  </p>
+
+  <h2>What Is a Self-Hosted NVR?</h2>
+
+  <p>
+    A self-hosted NVR (Network Video Recorder) is software that runs on a computer you control —
+    it could be a mini PC, an old desktop, or even a NAS device. It connects to your existing
+    cameras over your local network and records footage to local storage.
+  </p>
+
+  <p>Key benefits:</p>
+  <ul>
+    <li><strong>No monthly fees.</strong> One-time setup, then it runs indefinitely.</li>
+    <li><strong>Your data stays on-site.</strong> Footage never leaves your building.</li>
+    <li><strong>Works with any ONVIF/RTSP camera.</strong> No vendor lock-in.</li>
+    <li><strong>You control retention.</strong> Keep footage as long as your hard drive allows.</li>
+  </ul>
+
+  <h2>Why AI Person Detection Matters</h2>
+
+  <p>
+    Traditional motion detection is noisy. Every tree branch, passing car, and wandering animal
+    triggers an alert. Security teams quickly learn to ignore notifications — which defeats the
+    purpose.
+  </p>
+
+  <p>
+    AI-powered person detection solves this by using machine learning models (like YOLO) to identify
+    <em>people</em> specifically. Instead of 50 false alerts per day, you get 2-3 meaningful
+    notifications when someone actually walks into a restricted area.
+  </p>
+
+  <p>For churches and schools, this means:</p>
+  <ul>
+    <li>After-hours alerts only when a <em>person</em> enters the building</li>
+    <li>Parking lot monitoring that ignores cars and flags loitering individuals</li>
+    <li>Playground monitoring during school hours</li>
+    <li>Nursery and children's area access monitoring</li>
+  </ul>
+
+  <h2>What You Need to Get Started</h2>
+
+  <p>Setting up a self-hosted NVR is simpler than you might think:</p>
+
+  <h3>Hardware</h3>
+  <ul>
+    <li><strong>Any computer with 4GB+ RAM.</strong> A used Dell OptiPlex ($50-100 on eBay) works perfectly.</li>
+    <li><strong>Storage.</strong> A 1TB drive holds roughly 30 days of footage from 4 cameras at standard quality.</li>
+    <li><strong>Your existing cameras.</strong> If they support ONVIF or RTSP (most IP cameras do), they'll work.</li>
+  </ul>
+
+  <h3>Software</h3>
+  <p>
+    Several open-source and affordable NVR solutions exist. We built
+    <a href="/products/edgenvr">EdgeNVR</a> specifically for small organizations that want
+    AI person detection without the complexity of enterprise systems. It runs in Docker, sets up
+    in 5 minutes, and includes built-in YOLO-based person detection with Telegram notifications.
+  </p>
+
+  <h3>Network</h3>
+  <ul>
+    <li>Cameras and NVR on the same local network (wired recommended for reliability)</li>
+    <li>No special networking required — standard Ethernet</li>
+    <li>No internet connection needed for basic operation</li>
+  </ul>
+
+  <h2>Cost Comparison: Cloud vs. Self-Hosted</h2>
+
+  <p>Let's compare a typical 8-camera system over 3 years:</p>
+
+  <div class="comparison-box">
+    <div class="comparison-item">
+      <h4>Cloud NVR (e.g., Ring, Verkada)</h4>
+      <ul>
+        <li>Cameras: $200 x 8 = $1,600</li>
+        <li>Monthly: $15/camera x 8 = $120/month</li>
+        <li>3-year total: $1,600 + $4,320 = <strong>$5,920</strong></li>
+      </ul>
+    </div>
+    <div class="comparison-item">
+      <h4>Self-Hosted (EdgeNVR + Used Hardware)</h4>
+      <ul>
+        <li>Cameras: $200 x 8 = $1,600 (same cameras)</li>
+        <li>Mini PC: $100 (used)</li>
+        <li>Storage: $50 (1TB HDD)</li>
+        <li>Software: $49 (EdgeNVR Pro, one-time)</li>
+        <li>3-year total: <strong>$1,799</strong></li>
+      </ul>
+    </div>
+  </div>
+
+  <p>
+    <strong>That's a savings of $4,121 over 3 years</strong> — money that goes back into your ministry
+    instead of a cloud provider's pocket.
+  </p>
+
+  <h2>Getting Started Today</h2>
+
+  <p>If you're ready to take control of your security cameras:</p>
+
+  <ol>
+    <li><strong>Audit your current cameras.</strong> Check if they support ONVIF or RTSP (most IP cameras from the last 10 years do).</li>
+    <li><strong>Find a spare computer.</strong> Any PC with 4GB RAM and Docker support will work.</li>
+    <li><strong><a href="/products/edgenvr">Try EdgeNVR for free.</a></strong> The Community edition supports up to 4 cameras with full AI detection at no cost.</li>
+    <li><strong>Upgrade when ready.</strong> The Pro license ($49, one-time) unlocks unlimited cameras and Telegram alerts.</li>
+  </ol>
+
+  <p>
+    Ready to upgrade? <a href="https://pattonsecurity.lemonsqueezy.com/buy/edgenvr-pro?embed=1" class="lemonsqueezy-button">Get the Pro license</a> for unlimited cameras
+    and Telegram alerts, or <a href="/contact">get in touch</a> for help
+    with your setup.
+  </p>
+
+</BlogLayout>
+
+<style>
+  .comparison-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin: 30px 0;
+  }
+
+  .comparison-item {
+    background: rgba(0, 51, 102, 0.15);
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid rgba(184, 134, 11, 0.2);
+  }
+
+  .comparison-item h4 {
+    color: #B8860B;
+    margin-bottom: 15px;
+    font-size: 1.1em;
+  }
+
+  .comparison-item ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .comparison-item li {
+    padding: 5px 0;
+    color: #ECF0F1;
+  }
+
+  .comparison-item strong {
+    color: #B8860B;
+    font-size: 1.2em;
+  }
+
+  @media (max-width: 768px) {
+    .comparison-box {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
